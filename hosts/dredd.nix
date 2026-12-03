@@ -10,6 +10,7 @@
 
   rnl.labels.location = "inf1-p01-a2";
 
+  # TODO: create generic ceph profile / migrate to ceph
   # Storage
   rnl.storage = {
     disks = {
