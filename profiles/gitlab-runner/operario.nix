@@ -7,6 +7,10 @@ in
 {
   imports = [ ./common.nix ];
 
+  services.gitlab-runner.clear-docker-cache = {
+    enable = true;
+    dates = "Sun *-*-* 3:00:00";
+  };
   services.gitlab-runner.services = {
     CO-A = {
       dockerImage = alpineImage;
