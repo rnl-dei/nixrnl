@@ -482,4 +482,9 @@
     publicKey = "VCw07chPE3sldHhK7apcAXqHjnD/8YAFuR74o+iYEG0=";
     lastOctet = 97;
   }
+  {
+    # Vicente Araújo - Laptop
+    publicKey = "Z1tsShw1eZ3FxibWVpUf4UUv49GIaM8SBzBydNADDTs=";
+    lastOctet = 98;
+  }
 ]
