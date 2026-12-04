@@ -72,12 +72,6 @@ in
       [1;37mWelcome to RNL Cluster[0m - cluster@rnl.tecnico.ulisboa.pt
       https://rnl.tecnico.ulisboa.pt/servicos/cluster/
 
-      Your [1;31mvolatile[0m workspace is located at:
-
-          [1m/mnt/cirrus/users/[1;33mY[0;1m/[1;32mZ[0;1m/[1;34mistxxxx[1;33my[1;32mz[0m
-
-          also available in the $CLUSTER_HOME environment variable
-
       Jobs launched with [1;34msrun[0m will have their $HOME set to $CLUSTER_HOME.
 
       [1;31mSafeguard[0m your work by saving to AFS or your computer before logging out.
@@ -87,9 +81,10 @@ in
       terminated without warning.
 
       ------------------------------------------------
-      [1;31mIMPORTANT NOTICE:[0m
-      Users' workspaces have been cleaned. If you need any files that were previously under
-      your $CLUSTER_HOME, please send us an e-mail with your istid.
+      [1;31mWARNING:[0m
+      The volatile workspace at [1m/mnt/cirrus/users/[1;33mY[0;1m/[1;32mZ[0;1m/[1;34mistxxxx[1;33my[1;32mz[0m
+      will be deleted in the near future.
+      Please use your DSI provided workspace and backup any important data.
       [1;34mcluster@rnl.tecnico.ulisboa.pt[0m
       ------------------------------------------------
 

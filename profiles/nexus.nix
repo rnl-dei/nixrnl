@@ -42,6 +42,14 @@
 
       Only ports 1024-65535 are open for incoming connections.
 
+      ------------------------------------------------
+      [1;31mWARNING:[0m
+      The volatile workspace at [1m/mnt/cirrus/users/[1;33mY[0;1m/[1;32mZ[0;1m/[1;34mistxxxx[1;33my[1;32mz[0m
+      will be deleted in the near future.
+      Please use your DSI provided workspace and backup any important data.
+      [1;34mrnl@rnl.tecnico.ulisboa.pt[0m
+      ------------------------------------------------
+
     ################################################################################
 
   '';
