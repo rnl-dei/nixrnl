@@ -37,10 +37,10 @@
                   193.136.164.35/26 dev pub
               }
               virtual_routes {
-                  193.136.164.0/26 dev pub scope link table 135
                   default via 193.136.164.62 dev pub table 135
               }
               virtual_rules {
+                  from all table main suppress_prefixlength 0 priority 999
                   from 193.136.164.35 table 135 priority 1000
               }
           }
