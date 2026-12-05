@@ -37,7 +37,11 @@
                   193.136.164.35/26 dev pub
               }
               virtual_routes {
-                  default via 193.136.164.62 dev pub
+                  193.136.164.0/26 dev pub scope link table 135
+                  default via 193.136.164.62 dev pub table 135
+              }
+              virtual_rules {
+                  from 193.136.164.35 table 135 priority 1000
               }
           }
 
